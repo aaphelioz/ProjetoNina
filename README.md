@@ -1,6 +1,6 @@
 # ୨୧ Nina — sua assistente, do seu jeito ♡
 
-´Teste Já : exemplo.com´
+> Teste Já : exemplo.com
 
 Uma assistente virtual inteligente, personalizável e desenvolvida para acompanhar você em diferentes atividades: estudos, programação, organização, criatividade e muito mais.
 
